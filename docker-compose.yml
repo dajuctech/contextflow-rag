@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    env_file: [.env, .env.aws]
+    environment:
+      APP_ENV: local
+      AWS_PROFILE: ""
+    volumes:
+      - raw:/app/data/raw
+      - model-cache:/home/learner/.cache/huggingface
+  frontend:
+    build: .
+    command: ["streamlit", "run", "frontend/app.py", "--server.address", "0.0.0.0", "--server.port", "8501", "--server.maxUploadSize", "10"]
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      API_BASE: http://api:8000/api/v1
+    depends_on: [api]
+volumes:
+  raw:
+  model-cache:

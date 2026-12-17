@@ -1,0 +1,23 @@
+name: local-reference-checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7.1.6
+        with:
+          version: "0.13.15"
+          python-version: "3.12"
+      - run: uv sync --locked
+      - run: uv run ruff format --check src scripts tests frontend experiments migrations
+      - run: uv run ruff check src scripts tests frontend experiments migrations
+      - run: uv run mypy src
+      - run: uv run pytest tests/unit -q
+      - run: uv run bandit -r src -q
+      - run: uv export --no-dev --no-hashes --format requirements-txt -o /tmp/contextflow-audit.txt
+      - run: uv run pip-audit -r /tmp/contextflow-audit.txt

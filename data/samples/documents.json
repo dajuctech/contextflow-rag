@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DOC001",
+    "title": "Refund and Return Policy",
+    "filename": "DOC001_refund_and_return_policy.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC002",
+    "title": "Warranty Policy",
+    "filename": "DOC002_warranty_policy.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC003",
+    "title": "Delivery and Shipping Policy",
+    "filename": "DOC003_delivery_and_shipping_policy.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC004",
+    "title": "Payment Information",
+    "filename": "DOC004_payment_information.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC005",
+    "title": "Frequently Asked Questions",
+    "filename": "DOC005_frequently_asked_questions.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC006",
+    "title": "Product Information",
+    "filename": "DOC006_product_information.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC007",
+    "title": "Laptop Buying Guide",
+    "filename": "DOC007_laptop_buying_guide.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC008",
+    "title": "Technical Support Guide",
+    "filename": "DOC008_technical_support_guide.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC009",
+    "title": "Customer Support Procedures",
+    "filename": "DOC009_customer_support_procedures.md",
+    "knowledge_base_id": "techmart-public"
+  },
+  {
+    "id": "DOC010",
+    "title": "Internal Staff Policy",
+    "filename": "DOC010_internal_staff_policy.md",
+    "knowledge_base_id": "techmart-internal"
+  }
+]

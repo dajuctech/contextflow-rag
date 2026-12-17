@@ -1,0 +1,5 @@
+id,sku,name,category,brand,description,price_gbp,stock_quantity,ram_gb,storage_gb,warranty_months
+P001,DELL-INSP-16,Dell Inspiron Laptop,laptops,Dell,Everyday laptop,899.00,12,16,512,24
+P002,LEN-TP-32,Lenovo ThinkPad Laptop,laptops,Lenovo,Business laptop,1299.00,5,32,1024,36
+P003,HP-PAV-16,HP Pavilion Laptop,laptops,HP,Affordable laptop,749.00,20,16,256,12
+P004,SAM-GAL-8,Samsung Galaxy Smartphone,phones,Samsung,Mid-range smartphone,699.00,30,8,128,24

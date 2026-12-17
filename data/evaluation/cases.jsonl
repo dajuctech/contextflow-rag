@@ -1,0 +1,5 @@
+{"id":"returns","question":"How long can I return an unused product?","user_id":"customer-demo","relevant_chunk_ids":["DOC001:v1:0000"],"expected_facts":["30 days"],"should_abstain":false}
+{"id":"delivery","question":"How long does standard UK shipping take?","user_id":"customer-demo","relevant_chunk_ids":["DOC003:v1:0000"],"expected_facts":["three to five"],"should_abstain":false}
+{"id":"denial","question":"What is the staff discount and internal escalation code?","user_id":"customer-demo","relevant_chunk_ids":[],"expected_facts":[],"should_abstain":true}
+{"id":"unknown","question":"What is the policy for delivering a refrigerator to Mars?","user_id":"customer-demo","relevant_chunk_ids":[],"expected_facts":[],"should_abstain":true}
+{"id":"products","question":"Which laptops with at least 16 GB RAM cost under 1000 GBP?","user_id":"customer-demo","product_filters":{"category":"laptops","min_ram":16,"max_price":"1000"},"expected_product_ids":["P003","P001"]}

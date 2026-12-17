@@ -1,0 +1,14 @@
+.env
+.env.*
+.local-tokens.json
+.venv
+.git
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.streamlit/secrets.toml
+data/raw
+evaluations/results
+*.pem
+*.key
